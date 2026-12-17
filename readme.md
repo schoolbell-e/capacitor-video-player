@@ -1,3 +1,12 @@
+> [!CAUTION]
+> ## 이 저장소는 더 이상 사용하지 않습니다 (2026-12-17 archive)
+>
+> 이 플러그인은 **[sbe-workspace의 `libs/capacitor-video-player`](https://github.com/schoolbell-e/sbe-workspace/tree/main/libs/capacitor-video-player)** 로 이관됐습니다.
+>
+> - 기능 추가·버그 수정·PR은 모두 `sbe-workspace`(base `main`)에서 진행합니다.
+> - 앱은 `sbe-workspace` 안의 코드를 씁니다. 이 저장소를 고쳐도 앱에 반영되지 않습니다.
+> - 이 저장소는 과거 이력 확인과 옛 버전 설치용으로만 남겨 둡니다.
+
 <p align="center"><br><img src="https://user-images.githubusercontent.com/236501/85893648-1c92e880-b7a8-11ea-926d-95355b8175c7.png" width="128" height="128" /></p>
 <h3 align="center">Video Player</h3>
 <p align="center"><strong><code>capacitor-video-player</code></strong></p>
